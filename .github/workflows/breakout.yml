@@ -2,8 +2,8 @@ name: Generate Breakout
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # every day at 03:00 UTC
-  workflow_dispatch:       # lets you run it manually from the Actions tab
+    - cron: "0 3 * * *"
+  workflow_dispatch: 
   push:
     branches: [main]
 
@@ -22,7 +22,7 @@ jobs:
           output_path: ./dist/
           paddle_color: "#A9BFD9"
           ball_color: "#E8EDF5"
-          bricks_colors: "#161B22,#1E2A3A,#2E4560,#5A7699,#A9BFD9"
+          bricks_colors: "#161B22,#3B5577,#5E7EA6,#86A3C6,#C4D5EA"
 
       - name: Push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v4
