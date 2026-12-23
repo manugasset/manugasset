@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Manuel Gasset" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="fadeL" x1="0" x2="1">
+      <stop offset="0" stop-color="#0B0F17" stop-opacity="1"/>
+      <stop offset="0.42" stop-color="#0B0F17" stop-opacity="1"/>
+      <stop offset="0.62" stop-color="#0B0F17" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0B0F17" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="fadeV" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#0B0F17" stop-opacity="1"/>
+      <stop offset="0.22" stop-color="#0B0F17" stop-opacity="0"/>
+      <stop offset="0.78" stop-color="#0B0F17" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0B0F17" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#A9BFD9" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#A9BFD9" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#A9BFD9" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#A9BFD9" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#A9BFD9" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', serif; }
+    .mono  { font-family: 'SF Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', 'Courier New', monospace; }
+    .hx    { font-family: 'SF Mono', 'JetBrains Mono', Consolas, 'Liberation Mono', 'Courier New', monospace; font-size: 13px; fill: #E8EDF5; fill-opacity: 0.18; white-space: pre; }
+    .ad    { fill: #A9BFD9; fill-opacity: 0.35; }
+    .as    { fill-opacity: 0.13; }
+    .hb    { fill: #A9BFD9; fill-opacity: 0.85; animation: blink 3.2s ease-in-out infinite; }
+    .drift { animation: drift 38s linear infinite; }
+    .scanl { animation: scan 7s ease-in-out infinite; }
+    .name  { fill: #E8EDF5; font-size: 70px; letter-spacing: -0.5px; opacity: 0; animation: rise 1.1s ease-out 0.1s forwards; }
+    .line  { stroke: #A9BFD9; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 140; stroke-dashoffset: 140; animation: draw 1s ease-out 0.8s forwards; }
+    .slash { fill: #A9BFD9; font-size: 22px; }
+    .role  { fill: #E8EDF5; fill-opacity: 0.85; font-size: 22px; opacity: 0; animation: cycle 15s ease-in-out infinite; }
+    .r0 { animation-delay: 0s; }
+    .r1 { animation-delay: 3s; }
+    .r2 { animation-delay: 6s; }
+    .r3 { animation-delay: 9s; }
+    .r4 { animation-delay: 12s; }
+    .foot  { fill: #7F8BA0; font-size: 14px; letter-spacing: 1px; }
+    .pulse { fill: #A9BFD9; animation: pulse 2.4s ease-in-out infinite; transform-origin: 81px 241px; }
+    @keyframes drift { from { transform: translateY(0); } to { transform: translateY(-342px); } }
+    @keyframes scan  { 0% { transform: translateY(-80px); } 50% { transform: translateY(300px); } 100% { transform: translateY(-80px); } }
+    @keyframes blink { 0%, 100% { fill-opacity: 0.85; } 50% { fill-opacity: 0.35; } }
+    @keyframes rise  { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes draw  { to { stroke-dashoffset: 0; } }
+    @keyframes cycle { 0% { opacity: 0; } 4%, 16.0% { opacity: 1; } 20.0%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.7); } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="#0B0F17"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+
+    <!-- drifting memory dump -->
+    <g class="drift">
+      <text class="hx" y="22"><tspan class="ad" x="470">7ffd5a10</tspan><tspan x="566">4d 18 48 8d <tspan class="hb">3d</tspan> ff <tspan class="hb">e4</tspan> 48  8d <tspan class="hb">3d</tspan> 48 83 ec 20 23 <tspan class="hb">d9</tspan></tspan><tspan class="as" x="1030">|M.H.=..H.=H.. #.|</tspan></text>
+      <text class="hx" y="41"><tspan class="ad" x="470">7ffd5a20</tspan><tspan x="566">60 20 69 da <tspan class="hb">ee</tspan> e8 7f 7c  c3 af 93 25 <tspan class="hb">e8</tspan> <tspan class="hb">00</tspan> 00 00</tspan><tspan class="as" x="1030">|` i....|...%....|</tspan></text>
+      <text class="hx" y="60"><tspan class="ad" x="470">7ffd5a30</tspan><tspan x="566">68 74 62 e4 c5 b1 2f 62  69 6e 2f 73 68 3b 6f 42</tspan><tspan class="as" x="1030">|htb.../bin/sh;oB|</tspan></text>
+      <text class="hx" y="79"><tspan class="ad" x="470">7ffd5a40</tspan><tspan x="566">fe 2f 62 69 <tspan class="hb">6e</tspan> 2f 73 68  8e dc 8e b7 c2 <tspan class="hb">4d</tspan> 90 90</tspan><tspan class="as" x="1030">|./bin/sh.....M..|</tspan></text>
+      <text class="hx" y="98"><tspan class="ad" x="470">7ffd5a50</tspan><tspan x="566">c8 c9 cc 61 0f 05 38 1a  ff e4 48 83 ec 20 0d 0f</tspan><tspan class="as" x="1030">|...a..8...H.. ..|</tspan></text>
+      <text class="hx" y="117"><tspan class="ad" x="470">7ffd5a60</tspan><tspan x="566">c3 ba 3b ee 9f 48 83 ec  20 87 52 69 b9 48 8d 3d</tspan><tspan class="as" x="1030">|..;..H.. .Ri.H.=|</tspan></text>
+      <text class="hx" y="136"><tspan class="ad" x="470">7ffd5a70</tspan><tspan x="566">98 2e 85 55 72 a8 63 cd  74 2f 62 69 6e 2f 73 68</tspan><tspan class="as" x="1030">|...Ur.c.t/bin/sh|</tspan></text>
+      <text class="hx" y="155"><tspan class="ad" x="470">7ffd5a80</tspan><tspan x="566">55 48 89 e5 f1 b0 b2 ba  48 83 ec 20 64 f7 00 b0</tspan><tspan class="as" x="1030">|UH......H.. d...|</tspan></text>
+      <text class="hx" y="174"><tspan class="ad" x="470">7ffd5a90</tspan><tspan x="566">cc e8 <tspan class="hb">00</tspan> 00 00 00 66 5b  <tspan class="hb">aa</tspan> <tspan class="hb">68</tspan> 74 62 cd 2b 57 0e</tspan><tspan class="as" x="1030">|......f[.htb.+W.|</tspan></text>
+      <text class="hx" y="193"><tspan class="ad" x="470">7ffd5aa0</tspan><tspan x="566">6c 0f 05 7b a6 d6 1f b5  d7 42 09 5d 4c 2f 62 69</tspan><tspan class="as" x="1030">|l..{.....B.]L/bi|</tspan></text>
+      <text class="hx" y="212"><tspan class="ad" x="470">7ffd5ab0</tspan><tspan x="566">55 48 89 e5 f7 36 1d 8d  48 83 ec 20 0e 20 66 e7</tspan><tspan class="as" x="1030">|UH...6..H.. . f.|</tspan></text>
+      <text class="hx" y="231"><tspan class="ad" x="470">7ffd5ac0</tspan><tspan x="566">7e 84 67 46 c8 25 db cc  3e 4f bb 90 90 90 90 70</tspan><tspan class="as" x="1030">|~.gF.%...O.....p|</tspan></text>
+      <text class="hx" y="250"><tspan class="ad" x="470">7ffd5ad0</tspan><tspan x="566">2f 62 69 6e 2f 73 68 cc  52 ce 64 2f 09 ea 09 97</tspan><tspan class="as" x="1030">|/bin/sh.R.d/....|</tspan></text>
+      <text class="hx" y="269"><tspan class="ad" x="470">7ffd5ae0</tspan><tspan x="566">0f <tspan class="hb">05</tspan> 35 c3 90 90 90 90  <tspan class="hb">42</tspan> 84 fd <tspan class="hb">2d</tspan> <tspan class="hb">5d</tspan> <tspan class="hb">25</tspan> 08 85</tspan><tspan class="as" x="1030">|..5.....B..-]%..|</tspan></text>
+      <text class="hx" y="288"><tspan class="ad" x="470">7ffd5af0</tspan><tspan x="566">69 5b 09 12 68 74 62 61  7d 36 dd c9 9d 75 47 b1</tspan><tspan class="as" x="1030">|i[..htba}6...uG.|</tspan></text>
+      <text class="hx" y="307"><tspan class="ad" x="470">7ffd5b00</tspan><tspan x="566">07 68 74 62 dc 48 83 ec  20 <tspan class="hb">c3</tspan> 90 96 90 90 90 <tspan class="hb">90</tspan></tspan><tspan class="as" x="1030">|.htb.H.. .......|</tspan></text>
+      <text class="hx" y="326"><tspan class="ad" x="470">7ffd5b10</tspan><tspan x="566">2d ff e4 55 48 89 e5 77  48 8d 3d 4f c7 fd 68 74</tspan><tspan class="as" x="1030">|-..UH..wH.=O..ht|</tspan></text>
+      <text class="hx" y="345"><tspan class="ad" x="470">7ffd5b20</tspan><tspan x="566">68 74 62 db 47 08 75 55  48 89 e5 31 c0 c0 19 7d</tspan><tspan class="as" x="1030">|htb.G.uUH..1...}|</tspan></text>
+      <text class="hx" y="364"><tspan class="ad" x="470">7ffd5a10</tspan><tspan x="566">48 83 ec 20 2f 21 f2 26  78 69 eb c3 cc 17 65 90</tspan><tspan class="as" x="1030">|H.. /!..xi....e.|</tspan></text>
+      <text class="hx" y="383"><tspan class="ad" x="470">7ffd5a20</tspan><tspan x="566">9b 44 55 <tspan class="hb">48</tspan> 89 e5 <tspan class="hb">32</tspan> fa  92 ee 66 2b 08 27 <tspan class="hb">e6</tspan> <tspan class="hb">c6</tspan></tspan><tspan class="as" x="1030">|.DUH..2...f+....|</tspan></text>
+      <text class="hx" y="402"><tspan class="ad" x="470">7ffd5a30</tspan><tspan x="566">e6 48 c0 a9 31 c0 3d 64  94 21 27 db <tspan class="hb">18</tspan> 1a 92 4c</tspan><tspan class="as" x="1030">|.H..1.=d.!.....L|</tspan></text>
+      <text class="hx" y="421"><tspan class="ad" x="470">7ffd5a40</tspan><tspan x="566">92 41 e8 00 00 00 00 98  85 7a c9 cc 0f 05 fe e7</tspan><tspan class="as" x="1030">|.A.......z......|</tspan></text>
+      <text class="hx" y="440"><tspan class="ad" x="470">7ffd5a50</tspan><tspan x="566">e6 62 59 2e bc 67 d3 6b  ad ff b8 48 8d 3d 6e 0f</tspan><tspan class="as" x="1030">|.bY..g.k...H.=n.|</tspan></text>
+      <text class="hx" y="459"><tspan class="ad" x="470">7ffd5a60</tspan><tspan x="566">dd 0b e8 00 00 00 00 f2  fa e8 00 00 00 00 ef 7f</tspan><tspan class="as" x="1030">|................|</tspan></text>
+      <text class="hx" y="478"><tspan class="ad" x="470">7ffd5a70</tspan><tspan x="566">4d 37 ea 55 48 <tspan class="hb">89</tspan> e5 90  90 90 90 13 9b 80 <tspan class="hb">df</tspan> 39</tspan><tspan class="as" x="1030">|M7.UH..........9|</tspan></text>
+      <text class="hx" y="497"><tspan class="ad" x="470">7ffd5a80</tspan><tspan x="566">1c 2f 62 69 6e 2f 73 68  d7 0f 05 bd 11 d7 ca c3</tspan><tspan class="as" x="1030">|./bin/sh........|</tspan></text>
+      <text class="hx" y="516"><tspan class="ad" x="470">7ffd5a90</tspan><tspan x="566">69 66 63 71 97 ff e4 5f  f8 1c 4a 1b ff e4 55 48</tspan><tspan class="as" x="1030">|ifcq..._..J...UH|</tspan></text>
+      <text class="hx" y="535"><tspan class="ad" x="470">7ffd5aa0</tspan><tspan x="566"><tspan class="hb">2f</tspan> 62 69 6e 2f 73 68 a0  28 <tspan class="hb">a8</tspan> cc ef cc bf e2 55</tspan><tspan class="as" x="1030">|/bin/sh.(......U|</tspan></text>
+      <text class="hx" y="554"><tspan class="ad" x="470">7ffd5ab0</tspan><tspan x="566">d2 cf 55 48 89 e5 1f 20  ad ab 16 a2 98 ff e4 21</tspan><tspan class="as" x="1030">|..UH... .......!|</tspan></text>
+      <text class="hx" y="573"><tspan class="ad" x="470">7ffd5ac0</tspan><tspan x="566">b9 28 c8 7e 11 a6 e8 00  00 00 00 24 2b e8 00 00</tspan><tspan class="as" x="1030">|.(.~.......$+...|</tspan></text>
+      <text class="hx" y="592"><tspan class="ad" x="470">7ffd5ad0</tspan><tspan x="566"><tspan class="hb">e4</tspan> 90 90 90 90 <tspan class="hb">78</tspan> 3e <tspan class="hb">96</tspan>  <tspan class="hb">89</tspan> 85 0f 05 0f 05 ff <tspan class="hb">e4</tspan></tspan><tspan class="as" x="1030">|.....x..........|</tspan></text>
+      <text class="hx" y="611"><tspan class="ad" x="470">7ffd5ae0</tspan><tspan x="566">63 be 5b 85 03 ff e4 b3  31 c0 16 c3 68 74 62 68</tspan><tspan class="as" x="1030">|c.[.....1...htbh|</tspan></text>
+      <text class="hx" y="630"><tspan class="ad" x="470">7ffd5af0</tspan><tspan x="566">d1 5e 27 2f 62 69 6e 2f  73 68 20 ca 4f 2e cb d1</tspan><tspan class="as" x="1030">|.^./bin/sh .O...|</tspan></text>
+      <text class="hx" y="649"><tspan class="ad" x="470">7ffd5b00</tspan><tspan x="566">d5 9f b6 09 ba c8 68 de  d8 48 83 ec 20 ba 53 55</tspan><tspan class="as" x="1030">|......h..H.. .SU|</tspan></text>
+      <text class="hx" y="668"><tspan class="ad" x="470">7ffd5b10</tspan><tspan x="566">cb ff e4 57 c3 90 90 90  90 37 65 16 f7 c6 68 74</tspan><tspan class="as" x="1030">|...W.....7e...ht|</tspan></text>
+      <text class="hx" y="687"><tspan class="ad" x="470">7ffd5b20</tspan><tspan x="566">52 71 64 5d 15 50 3f 68  74 62 <tspan class="hb">62</tspan> 48 8d 3d 13 a5</tspan><tspan class="as" x="1030">|Rqd].P?htbbH.=..|</tspan></text>
+    </g>
+    <rect class="scanl" x="450" y="0" width="750" height="80" fill="url(#scan)"/>
+    <rect width="1200" height="300" fill="url(#fadeL)"/>
+    <rect width="1200" height="300" fill="url(#fadeV)"/>
+
+    <!-- foreground -->
+    <text class="serif name" x="68" y="146">Manuel Gasset</text>
+    <line class="line" x1="72" y1="170" x2="212" y2="170"/>
+
+    <text class="mono slash" x="72" y="212">/</text>
+    <text class="mono role r0" x="96" y="212">offensive security</text>
+    <text class="mono role r1" x="96" y="212">threat analysis</text>
+    <text class="mono role r2" x="96" y="212">secure software engineering</text>
+    <text class="mono role r3" x="96" y="212">breaking things to build them safer</text>
+    <text class="mono role r4" x="96" y="212">learning by hacking on Hack The Box</text>
+
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NjVmZTUyMi02NDgzLTRkNDctOTNjMS1iMjBlM2QwYzMxOGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGkympDbKsiVURRXOnK5z80AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkNDBlMjBjNi04YWNlLTRhOWEtODQ2NC1lNDFiNzA3MjJmNWVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNobOQUMn7QynKFzqM7R1lPIQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZYbvH15XRLz+JixkAjnVuL+cJqSRxMT+F0hGztRQ96OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA3v5jpXueuMqHzgrcqTOboAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBYDOSV8QAovGJ81e68jjgpuDzQ2e56Ejk1K8bshl+iOZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTJbZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk2NWZlNTIyLTY0ODMtNGQ0Ny05M2MxLWIyMGUzZDBjMzE4Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmZkNTlkMjRmLWQwMjktNDdhYi1iNDk2LTExOThmY2I3YzVjYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBlhu8fXldEvP4mLGQCOdW4v5wmpJHExP4XSEbO1FD3o6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg5YG/aAl07zl67PRFiN7GWXCCbwLdDIG0otA8AKWqkvKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggZdNcXJ357qgPgDtRb8BzXgQHzA7XlkvYWybgCUZje190Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOeeWOtOF99kd4klXPopry1x7M8fKNmAqGOTfsDpzNLRCA+McJyAHi0TxVo8EskM6vi4ZDBs40ikXf5lSGK42dg=</c2pa:manifest></metadata></svg>

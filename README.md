@@ -1,71 +1,63 @@
-<h1 align="center">Hi there, I'm Manuel :)</h1>
-
 <p align="center">
-Software Engineering Student | Cybersecurity Specialization | Full-Stack & Systems Development | Offensive Cybersecurity & Threat Analysis
+  <img src="assets/header.svg" width="100%" alt="Manuel Gasset, Software Engineering and Cybersecurity">
 </p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/manuel-gasset-elices-10bb70383/"><img src="https://img.shields.io/badge/LinkedIn-Manuel_Gasset_Elices-A9BFD9?style=flat-square&labelColor=0B0F17&logo=linkedin&logoColor=E8EDF5" alt="LinkedIn"></a>
+  <a href="mailto:manuel.gasset.05@gmail.com"><img src="https://img.shields.io/badge/Email-manuel.gasset.05-A9BFD9?style=flat-square&labelColor=0B0F17&logo=gmail&logoColor=E8EDF5" alt="Email"></a>
+  <a href="https://profile.hackthebox.com/profile/01a24bae-706c-73e8-b5e9-aaf42c58610f"><img src="https://img.shields.io/badge/Hack_The_Box-Profile-A9BFD9?style=flat-square&labelColor=0B0F17&logo=hackthebox&logoColor=E8EDF5" alt="Hack The Box"></a>
+</p>
 
-### Sobre mí | About me
+<p align="center">
+  <sub>Software Engineering · Cybersecurity Specialization · Full-Stack & Systems Development · Offensive Cybersecurity & Threat Analysis</sub>
+</p>
 
-**ES:**
-Soy Ingeniero de Software especializado en Ciberseguridad, apasionado por el desarrollo de software en todas sus capas — desde sistemas de bajo nivel hasta aplicaciones web. También me gusta crear software que resuelva problemas cotidianos de las personas, automatizando tareas para facilitar su día a día. En el ámbito de la seguridad, me interesa entender cómo los atacantes comprometen sistemas y redes, y aplicar ese conocimiento para construir software más resiliente.
+<p align="center">
+  <b>English</b> · <a href="README.es.md">Español</a>
+</p>
 
-**EN:**
-I'm a Software Engineering specializing in Cybersecurity, passionate about building software across the full stack — from low-level systems to web applications. I also enjoy creating software that solves everyday problems, automating tasks to make people's daily lives easier. On the security side, I'm interested in understanding how attackers compromise systems and networks, and applying that knowledge to build more resilient software.
+<br>
 
----
+### Hi there, I'm Manuel :)
 
-### What I Bring
+I'm a Software Engineer specializing in Cybersecurity, passionate about building software across the full stack, from low-level systems to web applications. I also enjoy creating software that solves everyday problems, automating tasks to make people's daily lives easier.
 
-- **Offensive Security:** Network reconnaissance, vulnerability assessment, lateral movement, system exploitation
-- **Full-Stack Development:** Web application architecture, REST APIs, relational & non-relational databases
-- **Systems Programming:** Low-level language development, memory management, performance optimization
-- **Agile Methodologies:** Sprint-based work, cross-functional team environments
-- **Languages:** Native Spanish, Professional Working Proficiency English
-- **Soft Skills:** Proactivity, self-discipline, strong personal organization
- 
----
+On the security side, I'm interested in understanding how attackers compromise systems and networks, and applying that knowledge to build more resilient software.
 
-### Tech Stack
+<br>
 
-**Lenguajes | Languages**
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash%2FShell-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+### Currently
 
-**Frameworks & Libraries**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
+- **Final year** of Software Engineering, specializing in Cybersecurity.
+- **Building my first public projects**, they'll show up here soon...
 
-**Databases**
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL%2FMariaDB-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<br>
 
-**Infrastructure**
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/-Git%2FGitHub-181717?style=flat-square&logo=github&logoColor=white)
+### Tech stack
 
-**Cybersecurity**
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/-Nmap-000000?style=flat-square&logo=nmap&logoColor=white)
-![Metasploit](https://img.shields.io/badge/-Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![BurpSuite](https://img.shields.io/badge/-Burp%20Suite-FF6633?style=flat-square)
-![Autopsy](https://img.shields.io/badge/-Autopsy-0078D7?style=flat-square)
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=js,ts,java,c,cpp,py,bash&theme=dark" alt="JavaScript, TypeScript, Java, C, C++, Python, Bash">
 
----
+**Frameworks & libraries**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express&theme=dark" alt="React, Next.js, Tailwind CSS, Node.js, Express">
 
-### Contact
+**Databases & infrastructure**<br>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,docker,aws,linux,git,github&theme=dark" alt="MongoDB, MySQL, PostgreSQL, Docker, AWS, Linux, Git, GitHub">
 
-- **LinkedIn:** [Manuel Gasset Elices](https://www.linkedin.com/in/manuel-gasset-elices-10bb70383/?locale=es)
-- **Email:** manuel.gasset.05@gmail.com
+**Cybersecurity**<br>
+<img src="https://img.shields.io/badge/Wireshark-0B0F17?style=for-the-badge&logo=wireshark&logoColor=A9BFD9" alt="Wireshark">
+<img src="https://img.shields.io/badge/Nmap-0B0F17?style=for-the-badge" alt="Nmap">
+<img src="https://img.shields.io/badge/Metasploit-0B0F17?style=for-the-badge&logo=metasploit&logoColor=A9BFD9" alt="Metasploit">
+<img src="https://img.shields.io/badge/Burp_Suite-0B0F17?style=for-the-badge&logo=burpsuite&logoColor=A9BFD9" alt="Burp Suite">
+<img src="https://img.shields.io/badge/Autopsy-0B0F17?style=for-the-badge" alt="Autopsy">
+<img src="https://img.shields.io/badge/Kali_Linux-0B0F17?style=for-the-badge&logo=kalilinux&logoColor=A9BFD9" alt="Kali Linux">
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manugasset/manugasset/output/custom.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manugasset/manugasset/output/light.svg">
+  <img src="https://raw.githubusercontent.com/manugasset/manugasset/output/light.svg" width="100%" alt="Breakout game played on my contribution graph">
+</picture>
+
+<p align="center"><sub>Thanks for stopping by.</sub></p>
