@@ -19,6 +19,7 @@ jobs:
         uses: cyprieng/github-breakout@v1
         with:
           github_username: ${{ github.repository_owner }}
+          github_token: ${{ secrets.BREAKOUT_TOKEN }}
           output_path: ./dist/
           paddle_color: "#A9BFD9"
           ball_color: "#E8EDF5"
